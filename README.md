@@ -1,6 +1,6 @@
 # Blinkit Sales & Outlet Analytics Dashboard (Power BI)
 
-An interactive Power BI dashboard analyzing Blinkit retail sales, item categories, outlet establishment trends, and store performance across outlet sizes, tiers, and types[cite: 2].
+An interactive Power BI dashboard analyzing Blinkit retail sales, item categories, outlet establishment trends, and store performance across outlet sizes, tiers, and types.
 
 ## Dashboard Preview
 
@@ -36,8 +36,8 @@ An interactive Power BI dashboard analyzing Blinkit retail sales, item categorie
 
 * `README.md` — Project overview, dataset summary, KPIs, and key findings
 * `blinkit_dashboard.png` — Full dashboard screenshot
-* `*.pbix` — Power BI report file (open in Power BI Desktop to explore data model, measures, and interactive filters)[cite: 2]
+* `Blinkit.pbix` — Power BI report file (open in Power BI Desktop to explore data model, measures, and interactive filters)[cite: 2]
 
 ## Tools Used
 
-* Microsoft Power BI Desktop (Data modeling, DAX measures/calculations, interactive report design)[cite: 2]
+* Microsoft Power BI Desktop (Data modeling, DAX measures/calculations, interactive report design)
