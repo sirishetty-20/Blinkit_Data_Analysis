@@ -6,8 +6,6 @@ An interactive Power BI dashboard analyzing Blinkit retail sales, item categorie
 
 ![Blinkit Dashboard](blinkit_dashboard.png)
 
-*(Tip: Save your dashboard image as `blinkit_dashboard.png` in the root of this repository so the preview above renders automatically.)*
-
 ## Dataset Used
 
 * Source File: `BlinkIT Grocery Data.xlsx` (8,523 grocery item/outlet records across 12 columns)
